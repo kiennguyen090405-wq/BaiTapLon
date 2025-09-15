@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="DonHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FORMDK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FORMDN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormQR.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="mainmenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PaymentOptionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="QLKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="QLNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Hoadon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="QLSPFORM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SanPhamchokhachhang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GioHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

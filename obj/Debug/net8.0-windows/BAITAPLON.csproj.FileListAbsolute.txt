@@ -1,0 +1,245 @@
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.exe
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.csproj.AssemblyReference.cache
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.DonHang.resources
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.FORMDK.resources
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.FORMDN.resources
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.GioHang.resources
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.Hoadon.resources
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.mainmenu.resources
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.QLKhachHang.resources
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.QLNhanVien.resources
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\QuanLySanPham.QLSPFORM.resources
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.SanPhamchokhachhang.resources
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.csproj.GenerateResource.cache
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.GeneratedMSBuildEditorConfig.editorconfig
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.AssemblyInfoInputs.cache
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.AssemblyInfo.cs
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.csproj.CoreCompileInputs.cache
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.csproj.Up2Date
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\refint\BAITAPLON.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.pdb
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.deps.json
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.runtimeconfig.json
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.pdb
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.genruntimeconfig.cache
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\ref\BAITAPLON.dll
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.FormQR.resources
+D:\BAITAPLONLAMWEB\BAITAPLON\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.PaymentOptionForm.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.exe
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.deps.json
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.runtimeconfig.json
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.pdb
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.DonHang.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.FORMDK.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.FORMDN.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.FormQR.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.GioHang.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.Hoadon.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.mainmenu.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.PaymentOptionForm.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.QLKhachHang.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.QLNhanVien.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\QuanLySanPham.QLSPFORM.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.SanPhamchokhachhang.resources
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.AssemblyInfo.cs
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.csproj.Up2Date
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\refint\BAITAPLON.dll
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.pdb
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.genruntimeconfig.cache
+C:\Users\Admin\Desktop\WorkShop\C#\BAITAPLON\obj\Debug\net8.0-windows\ref\BAITAPLON.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.exe
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.deps.json
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.runtimeconfig.json
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.pdb
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.DonHang.resources
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.FORMDK.resources
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.FORMDN.resources
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.FormQR.resources
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.GioHang.resources
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.Hoadon.resources
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.mainmenu.resources
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.PaymentOptionForm.resources
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.QLKhachHang.resources
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.QLNhanVien.resources
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\QuanLySanPham.QLSPFORM.resources
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.SanPhamchokhachhang.resources
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.csproj.GenerateResource.cache
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.csproj.Up2Date
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\refint\BAITAPLON.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.pdb
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.genruntimeconfig.cache
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\ref\BAITAPLON.dll
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\bin\Debug\net8.0-windows\BAITAPLON.dll.config
+C:\Users\DELL\OneDrive\Máy tính\BAITAPLON\obj\Debug\net8.0-windows\BAITAPLON.Properties.Resources.resources
