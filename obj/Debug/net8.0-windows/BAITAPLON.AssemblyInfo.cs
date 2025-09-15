@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BAITAPLON")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+16424930c6eeba5f487406c063c85dcdc4bb991b")]
 [assembly: System.Reflection.AssemblyProductAttribute("BAITAPLON")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BAITAPLON")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
